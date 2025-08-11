@@ -1,0 +1,51 @@
+.outer {
+  background: linear-gradient(135deg, #1e1e1e, #2c2c54);
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  max-width: 1100px;
+}
+
+/* Career Cards */
+.cards {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  color: white;
+  padding: 1.5rem;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.cards:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.cards h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: #ffd700; /* gold highlight */
+}
+
+.cards h4 {
+  margin: 0.5rem 0;
+  font-weight: 500;
+}
+
+.cards p {
+  margin: 0.3rem 0;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}

@@ -1,0 +1,144 @@
+.about {
+  background: linear-gradient(135deg, #1e1e1e, #2c2c54);
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+/* Shared Card Styles */
+.cards {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 1.5rem;
+  margin: 1.5rem;
+  height: 300px;
+  width: 90%;
+  max-width: 400px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.cards:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* Flip Card Effect */
+.cardInner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.8s ease;
+}
+.cards:hover .cardInner,
+.hobbyCard:hover .cardInner {
+  transform: rotateY(180deg);
+}
+
+.cardFront, .cardBack {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.cardFront {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.cardFront img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  object-fit: cover;
+}
+.cardFront h2 {
+  margin: 0.5rem 0;
+}
+
+.cardBack {
+  transform: rotateY(180deg);
+  background: rgba(255, 255, 255, 0.08);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+.cardBack img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* Profile Card */
+.profile {
+  max-width: 300px;
+}
+.profile h1 {
+  font-size: 1.5rem;
+}
+.profile p {
+  opacity: 0.85;
+}
+
+/* Hobbies Section */
+.hobbiesSection {
+  width: 100%;
+  max-width: 1100px;
+  margin-top: 2rem;
+}
+.hobbiesSlider {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+.hobbyCard {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 1rem;
+  width: 300px;
+  min-height: 400px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.hobbyCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.4);
+}
+.hobbyCard img {
+  border-radius: 12px;
+  margin: 0.5rem 0;
+  max-height: 150px;
+  object-fit: cover;
+}
+.hobbyCard ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0;
+}
+.hobbyCard li {
+  padding: 0.3rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 0.9rem;
+}
+
+/* Quotes Styling */
+.quotes {
+  display: block;
+  margin-top: 1rem;
+  font-style: italic;
+  color: #ffd700;
+}

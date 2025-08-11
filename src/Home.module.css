@@ -1,0 +1,89 @@
+* {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e1e, #2c2c54);
+  height: 100vh;
+  padding: 2rem;
+  color: white;
+}
+
+/* Kural Card */
+.kural {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  margin-top: 2rem;
+  max-width: 600px;
+  width: 90%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.kural:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.5);
+}
+.kural h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+  line-height: 1.6;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Profile Card */
+.profilecard {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 2rem;
+  width: 320px;
+  text-align: center;
+  margin: 3rem auto 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.profilecard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.4);
+}
+.profilecard h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+.profilecard h3 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+/* Social Media Section */
+.socialmedia {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 1.5rem;
+  width: 90%;
+  max-width: 500px;
+  margin-top: 2rem;
+}
+.contact {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.contact a {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.contact a:hover {
+  transform: scale(1.2);
+  opacity: 0.85;
+}
