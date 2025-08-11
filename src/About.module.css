@@ -75,6 +75,7 @@
   align-items: center;
   color: white;
   text-align: center;
+  overflow: scroll;
 }
 .cardBack img {
   width: 100%;
