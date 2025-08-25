@@ -77,6 +77,9 @@
   text-align: center;
   overflow: scroll;
 }
+.cardBack::-webkit-scrollbar {
+  display: none;
+}
 .cardBack img {
   width: 100%;
   border-radius: 15px;
